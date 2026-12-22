@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Главная | Орбита</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<canvas id="sky" aria-hidden="true"></canvas>
+<nav><b>ОРБИТА</b><div><a href="index.html" aria-current="page">Главная</a><a href="planets.html">Планеты</a><a href="booking.html">Заявка</a><a href="games.html">Игры</a><a href="about.html">О проекте</a></div></nav>
+<main>
+<header class="wrap">
+  <h1>ОРБИТА</h1>
+  <p class="sub">Путешествия по Солнечной системе</p>
+  <a class="btn" href="planets.html">Выбрать планету</a>
+  <div class="system" aria-hidden="true">
+    <div class="sun"></div>
+    <div class="orb" style="--i:27%;--t:5s;--c:#b9b4c7"></div>
+    <div class="orb" style="--i:14%;--t:9s;--c:#7aa2ff"></div>
+    <div class="orb" style="--i:0%;--t:15s;--c:#ff7a59"></div>
+  </div>
+</header>
+<section class="wrap rv">
+  <h2>Пуск</h2>
+  <div class="card pad">
+    <div id="rocket" aria-hidden="true">🚀</div>
+    <div id="count" class="big" role="status">Готовы?</div>
+    <button id="go">Запустить ракету</button>
+  </div>
+</section>
+</main>
+<script src="js/stars.js"></script>
+<script src="js/rocket.js"></script>
+</body>
+</html>

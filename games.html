@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Игры | Орбита</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<canvas id="sky" aria-hidden="true"></canvas>
+<nav><b>ОРБИТА</b><div><a href="index.html">Главная</a><a href="planets.html">Планеты</a><a href="booking.html">Заявка</a><a href="games.html" aria-current="page">Игры</a><a href="about.html">О проекте</a></div></nav>
+<main>
+<section class="wrap">
+  <h2>Метеориты</h2>
+  <div class="card">
+    <p class="sub">Уворачивайтесь: водите мышью или пальцем по полю, либо жмите стрелки ← →.</p>
+    <p>Очки: <b id="score">0</b> · Рекорд: <b id="best">0</b></p>
+    <canvas id="game" width="320" height="420" aria-label="Игровое поле"></canvas>
+    <button id="start">Старт</button>
+  </div>
+</section>
+<section class="wrap">
+  <h2>Космические пары</h2>
+  <div class="card">
+    <p class="sub">Найдите все одинаковые картинки.</p>
+    <p id="moves" role="status"></p>
+    <div id="pairs"></div>
+    <button id="again">Заново</button>
+  </div>
+</section>
+</main>
+<script src="js/stars.js"></script>
+<script src="js/games.js"></script>
+</body>
+</html>

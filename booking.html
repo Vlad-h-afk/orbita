@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Заявка | Орбита</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<canvas id="sky" aria-hidden="true"></canvas>
+<nav><b>ОРБИТА</b><div><a href="index.html">Главная</a><a href="planets.html">Планеты</a><a href="booking.html" aria-current="page">Заявка</a><a href="games.html">Игры</a><a href="about.html">О проекте</a></div></nav>
+<main>
+<section class="wrap">
+  <h2>Заявка на полёт</h2>
+  <form id="form" class="card" novalidate>
+    <label>Имя<input id="name" autocomplete="off"></label>
+    <label>Куда<select id="dest"><option>Луна</option><option>Марс</option><option>Венера</option><option>Юпитер</option><option>Сатурн</option></select></label>
+    <label>Пассажиров<input id="people" type="number" min="1" max="6" value="1"></label>
+    <button>Отправить</button>
+    <p id="msg" role="status"></p>
+  </form>
+  <ul id="orders"></ul>
+  <button id="clear">Очистить список</button>
+</section>
+</main>
+<script src="js/stars.js"></script>
+<script src="js/booking.js"></script>
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Планеты | Орбита</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<canvas id="sky" aria-hidden="true"></canvas>
+<nav><b>ОРБИТА</b><div><a href="index.html">Главная</a><a href="planets.html" aria-current="page">Планеты</a><a href="booking.html">Заявка</a><a href="games.html">Игры</a><a href="about.html">О проекте</a></div></nav>
+<main>
+<section id="planets" class="wrap rv">
+  <h2>Куда летим?</h2>
+  <div class="row" id="list"></div>
+  <div class="card" aria-live="polite">
+    <div class="ball" id="ball"></div>
+    <h3 id="name"></h3>
+    <p class="sub" id="info"></p>
+    <label>Ваш вес на Земле, кг<br><input id="kg" type="number" min="1" max="300" value="70"></label>
+    <div id="res"></div>
+  </div>
+</section>
+<section class="wrap rv">
+  <h2>Сколько лететь?</h2>
+  <div class="card">
+    <p class="sub">Расстояние до выбранной планеты при самом близком сближении, по прямой. Настоящий полёт идёт по дуге и занимает дольше.</p>
+    <label>Скорость корабля: <b id="vout"></b> км/ч<br><input id="speed" type="range" min="5000" max="100000" step="5000" value="40000"></label>
+    <div id="time" class="big"></div>
+  </div>
+</section>
+</main>
+<script src="js/stars.js"></script>
+<script src="js/planets.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
